@@ -1,0 +1,118 @@
+{
+    "id": "a5251fc3-e963-40f4-8a57-7407f5bfa3d3",
+    "task_name": "task_2_env_precedence_rule",
+    "trial_name": "task_2_env_precedence_rule__bERUXDx",
+    "trial_uri": "file:///C:/Users/KIIT/click-factory/task_factory/out_oracle_all/2026-11-27__22-49-35/task_2_env_precedence_rule__bERUXDx",
+    "task_id": {
+        "path": "generated_tasks\\task_2_env_precedence_rule"
+    },
+    "source": null,
+    "task_checksum": "4c8fa0ac591d589fdad1c56f7013a055df2ba7dd3a194683b599da2a743d16f4",
+    "config": {
+        "task": {
+            "path": "generated_tasks\\task_2_env_precedence_rule",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "task_2_env_precedence_rule__bERUXDx",
+        "trials_dir": "out_oracle_all\\2026-11-27__22-49-35",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "650b7f7d-0a43-4e71-a3ff-558fc05e9578",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": null,
+    "verifier_environment_mode": "shared",
+    "exception_info": {
+        "exception_type": "FileNotFoundError",
+        "exception_message": "Solution script not found: C:\\Users\\KIIT\\click-factory\\task_factory\\generated_tasks\\task_2_env_precedence_rule\\solution\\solve.sh",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\KIIT\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 609, in run\n    await self._run()\n  File \"C:\\Users\\KIIT\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\harbor\\trial\\single_step.py\", line 40, in _run\n    await self._run_agent()\n  File \"C:\\Users\\KIIT\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\harbor\\trial\\single_step.py\", line 76, in _run_agent\n    await self._run_agent_phase(\n  File \"C:\\Users\\KIIT\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 769, in _run_agent_phase\n    await asyncio.wait_for(\n  File \"C:\\Users\\KIIT\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\asyncio\\tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"C:\\Users\\KIIT\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\harbor\\agents\\oracle.py\", line 97, in run\n    raise FileNotFoundError(f\"Solution script not found: {solve_path}\")\nFileNotFoundError: Solution script not found: C:\\Users\\KIIT\\click-factory\\task_factory\\generated_tasks\\task_2_env_precedence_rule\\solution\\solve.sh\n",
+        "occurred_at": "2026-11-27T17:19:50.650706Z"
+    },
+    "started_at": "2026-11-27T17:19:37.120673Z",
+    "finished_at": "2026-11-27T17:20:02.645087Z",
+    "environment_setup": {
+        "started_at": "2026-11-27T17:19:37.841306Z",
+        "finished_at": "2026-11-27T17:19:50.134318Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-27T17:19:50.134318Z",
+        "finished_at": "2026-11-27T17:19:50.134318Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-27T17:19:50.134318Z",
+        "finished_at": "2026-11-27T17:19:50.134318Z"
+    },
+    "verifier": null,
+    "step_results": null
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "task_1_custom_param_type",
+    "title": "Custom range/token ParamType validator",
+    "behavior": "Add a custom ParamType that parses and validates a structured value and raises click.BadParameter on invalid input."
+  },
+  {
+    "id": "task_2_env_precedence_rule",
+    "title": "Conditional environment variable override",
+    "behavior": "Resolve an option's value from an environment variable only when a specific flag or mode condition applies."
+  },
+  {
+    "id": "task_3_group_hook_state",
+    "title": "Group pre/post subcommand hook",
+    "behavior": "Enforce a group-level check or pass shared context state when nested subcommands execute."
+  },
+  {
+    "id": "task_4_output_formatter_flag",
+    "title": "Flag-controlled output format",
+    "behavior": "Switch output formatting between standard and structured/compact output when a specific option is passed."
+  },
+  {
+    "id": "task_5_option_conflict_rule",
+    "title": "Mutually exclusive or paired options",
+    "behavior": "Reject conflicting option combinations or enforce a required companion option with a clear error."
+  }
+]

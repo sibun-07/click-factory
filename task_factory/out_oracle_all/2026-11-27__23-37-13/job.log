@@ -1,0 +1,30 @@
+Agent 'nop' does not declare an options_model; leftover kwargs are ignored
+Agent 'nop' does not declare an options_model; leftover kwargs are ignored
+Agent 'nop' does not declare an options_model; leftover kwargs are ignored
+Agent 'nop' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__a5a7509d8dc559cc36355358f382177b: docker inspect returned 1
+Skipping image OS validation for hb__a5a7509d8dc559cc36355358f382177b: docker inspect returned 1
+Skipping image OS validation for hb__a5a7509d8dc559cc36355358f382177b: docker inspect returned 1
+Skipping image OS validation for hb__a5a7509d8dc559cc36355358f382177b: docker inspect returned 1
+Collecting main service artifacts
+Collecting main service artifacts
+Collecting main service artifacts
+Collecting main service artifacts
+Trial task_4_output_formatter_flag__LsKER8d failed: No reward file found at out_oracle_all\2026-11-27__23-37-13\task_4_output_formatter_flag__LsKER8d\verifier\reward.txt or out_oracle_all\2026-11-27__23-37-13\task_4_output_formatter_flag__LsKER8d\verifier\reward.json
+Trial task_1_custom_param_type__HrKNLvC failed: No reward file found at out_oracle_all\2026-11-27__23-37-13\task_1_custom_param_type__HrKNLvC\verifier\reward.txt or out_oracle_all\2026-11-27__23-37-13\task_1_custom_param_type__HrKNLvC\verifier\reward.json
+Trial task_3_group_hook_state__kMEWSDN failed: No reward file found at out_oracle_all\2026-11-27__23-37-13\task_3_group_hook_state__kMEWSDN\verifier\reward.txt or out_oracle_all\2026-11-27__23-37-13\task_3_group_hook_state__kMEWSDN\verifier\reward.json
+Trial task_2_env_precedence_rule__K6qp3Wj failed: No reward file found at out_oracle_all\2026-11-27__23-37-13\task_2_env_precedence_rule__K6qp3Wj\verifier\reward.txt or out_oracle_all\2026-11-27__23-37-13\task_2_env_precedence_rule__K6qp3Wj\verifier\reward.json
+Exception RewardFileNotFoundError is in exclude_exceptions, not retrying
+Not retrying trial because the exception is not in include_exceptions or the maximum number of retries has been reached
+Agent 'nop' does not declare an options_model; leftover kwargs are ignored
+Exception RewardFileNotFoundError is in exclude_exceptions, not retrying
+Not retrying trial because the exception is not in include_exceptions or the maximum number of retries has been reached
+Exception RewardFileNotFoundError is in exclude_exceptions, not retrying
+Not retrying trial because the exception is not in include_exceptions or the maximum number of retries has been reached
+Exception RewardFileNotFoundError is in exclude_exceptions, not retrying
+Not retrying trial because the exception is not in include_exceptions or the maximum number of retries has been reached
+Skipping image OS validation for hb__a5a7509d8dc559cc36355358f382177b: docker inspect returned 1
+Collecting main service artifacts
+Trial task_5_option_conflict_rule__zWR63oZ failed: No reward file found at out_oracle_all\2026-11-27__23-37-13\task_5_option_conflict_rule__zWR63oZ\verifier\reward.txt or out_oracle_all\2026-11-27__23-37-13\task_5_option_conflict_rule__zWR63oZ\verifier\reward.json
+Exception RewardFileNotFoundError is in exclude_exceptions, not retrying
+Not retrying trial because the exception is not in include_exceptions or the maximum number of retries has been reached

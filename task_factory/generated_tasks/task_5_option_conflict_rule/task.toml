@@ -1,0 +1,5 @@
+id = "task_5_option_conflict_rule"
+title = "Mutually exclusive or paired options"
+repository = "https://github.com/pallets/click.git"
+base_commit = "fd183b2ced1cb5857784fe7fb22f4982f671f098"
+license = "BSD-3-Clause"

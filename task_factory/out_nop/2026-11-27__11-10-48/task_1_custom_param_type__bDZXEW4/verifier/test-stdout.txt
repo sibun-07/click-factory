@@ -1,0 +1,9 @@
+/tests/test.sh: line 1: r: command not found
+/tests/test.sh: line 5: n
+
+[System.IO.File]::WriteAllText(
+  /workspace/repogenerated_taskstask_1_custom_param_typeteststest.sh,
+   + : No such file or directory
+/tests/test.sh: line 1: =: command not found
+/tests/test.sh: line 16: syntax error near unexpected token `$false'
+/tests/test.sh: line 16: `  [System.Text.UTF8Encoding]::new($false)'

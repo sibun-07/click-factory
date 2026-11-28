@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\site-packages\harbor\trial\trial.py", line 609, in run
+    await self._run()
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\site-packages\harbor\trial\single_step.py", line 40, in _run
+    await self._run_agent()
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\site-packages\harbor\trial\single_step.py", line 76, in _run_agent
+    await self._run_agent_phase(
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\site-packages\harbor\trial\trial.py", line 769, in _run_agent_phase
+    await asyncio.wait_for(
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\site-packages\harbor\agents\oracle.py", line 97, in run
+    raise FileNotFoundError(f"Solution script not found: {solve_path}")
+FileNotFoundError: Solution script not found: C:\Users\KIIT\click-factory\task_factory\generated_tasks\task_4_output_formatter_flag\solution\solve.sh

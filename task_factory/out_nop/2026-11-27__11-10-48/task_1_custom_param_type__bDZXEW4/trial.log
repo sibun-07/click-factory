@@ -1,0 +1,3 @@
+Skipping image OS validation for hb__a5a7509d8dc559cc36355358f382177b: docker inspect returned 1
+Collecting main service artifacts
+Trial task_1_custom_param_type__bDZXEW4 failed: No reward file found at out_nop\2026-11-27__11-10-48\task_1_custom_param_type__bDZXEW4\verifier\reward.txt or out_nop\2026-11-27__11-10-48\task_1_custom_param_type__bDZXEW4\verifier\reward.json

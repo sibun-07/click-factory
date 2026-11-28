@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "generated_tasks\\task_1_custom_param_type"
+    },
+    "trial_name": "task_1_custom_param_type__bDZXEW4",
+    "trials_dir": "out_nop\\2026-11-27__11-10-48",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "f8c56a16-8f63-4d57-ae2a-f518ffda0b7f"
+}

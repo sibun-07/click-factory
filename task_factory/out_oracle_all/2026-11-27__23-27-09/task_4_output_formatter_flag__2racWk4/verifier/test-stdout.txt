@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /workspace/repo
+configfile: pyproject.toml
+collected 1 item
+
+tests/test_task_4_output_formatter_flag.py F                             [100%]
+
+=================================== FAILURES ===================================
+__________________ test_task_4_output_formatter_flag_feature ___________________
+
+    def test_task_4_output_formatter_flag_feature():
+        # Replace with real assertion that fails before patch and passes after patch
+>       assert False, 'Feature not implemented yet'
+E       AssertionError: Feature not implemented yet
+E       assert False
+
+tests/test_task_4_output_formatter_flag.py:5: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_task_4_output_formatter_flag.py::test_task_4_output_formatter_flag_feature
+============================== 1 failed in 0.03s ===============================

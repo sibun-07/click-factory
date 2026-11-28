@@ -1,0 +1,120 @@
+{
+    "id": "0cd87da7-a792-4f40-8a41-8d3f1cc0208e",
+    "task_name": "task_3_group_hook_state",
+    "trial_name": "task_3_group_hook_state__pKsyWBC",
+    "trial_uri": "file:///C:/Users/KIIT/click-factory/task_factory/out_nop_all/2026-11-28__19-04-48/task_3_group_hook_state__pKsyWBC",
+    "task_id": {
+        "path": "generated_tasks\\task_3_group_hook_state"
+    },
+    "source": null,
+    "task_checksum": "1640bbccd66859f75e2445fd2edc6e3631ad1b886d89568935e3683c6d972939",
+    "config": {
+        "task": {
+            "path": "generated_tasks\\task_3_group_hook_state",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "task_3_group_hook_state__pKsyWBC",
+        "trials_dir": "out_nop_all\\2026-11-28__19-04-48",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "nop",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "b347ba5b-faa2-4501-a3e1-f30e9ed9779a",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-11-28T13:34:49.738612Z",
+    "finished_at": "2026-11-28T13:35:12.055762Z",
+    "environment_setup": {
+        "started_at": "2026-11-28T13:34:50.441598Z",
+        "finished_at": "2026-11-28T13:35:03.939127Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-28T13:35:03.939127Z",
+        "finished_at": "2026-11-28T13:35:03.939127Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-28T13:35:03.939127Z",
+        "finished_at": "2026-11-28T13:35:03.939662Z"
+    },
+    "verifier": {
+        "started_at": "2026-11-28T13:35:05.531663Z",
+        "finished_at": "2026-11-28T13:35:07.844219Z"
+    },
+    "step_results": null
+}

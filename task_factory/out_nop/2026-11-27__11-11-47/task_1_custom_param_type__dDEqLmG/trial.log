@@ -1,0 +1,3 @@
+Skipping image OS validation for hb__a5a7509d8dc559cc36355358f382177b: docker inspect returned 1
+Trial task_1_custom_param_type__dDEqLmG failed: Solution script not found: C:\Users\KIIT\click-factory\task_factory\generated_tasks\task_1_custom_param_type\solution\solve.sh
+Collecting main service artifacts

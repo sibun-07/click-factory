@@ -1,0 +1,21 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index f57ada6..0aed927 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -3133,3 +3133,16 @@ def __getattr__(name: str) -> object:
+         return _MultiCommand
+ 
+     raise AttributeError(name)
++
++def validate_mutually_exclusive(ctx, param_names):
++    present = [
++        name
++        for name in param_names
++        if ctx.params.get(name) not in (None, False)
++    ]
++    if len(present) > 1:
++        from .exceptions import UsageError
++
++        raise UsageError(
++            f"Options {', '.join(present)} are mutually exclusive.", ctx=ctx
++        )

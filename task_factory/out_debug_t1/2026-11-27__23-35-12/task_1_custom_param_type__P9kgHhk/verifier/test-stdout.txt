@@ -1,0 +1,63 @@
+/:
+total 72
+drwxr-xr-x   1 root root 4096 Nov 27 18:05 .
+drwxr-xr-x   1 root root 4096 Nov 27 18:05 ..
+-rwxr-xr-x   1 root root    0 Nov 27 18:05 .dockerenv
+lrwxrwxrwx   1 root root    7 Nov  8 20:20 bin -> usr/bin
+drwxr-xr-x   2 root root 4096 Nov  8 20:20 boot
+drwxr-xr-x   5 root root  340 Nov 27 18:05 dev
+drwxr-xr-x   1 root root 4096 Nov 27 18:05 etc
+drwxr-xr-x   2 root root 4096 Nov  8 20:20 home
+lrwxrwxrwx   1 root root    7 Nov  8 20:20 lib -> usr/lib
+lrwxrwxrwx   1 root root    9 Nov  8 20:20 lib64 -> usr/lib64
+drwxr-xr-x   5 root root 4096 Nov 27 18:05 logs
+drwxr-xr-x   2 root root 4096 Nov 23 00:00 media
+drwxr-xr-x   2 root root 4096 Nov 23 00:00 mnt
+drwxr-xr-x   2 root root 4096 Nov 23 00:00 opt
+dr-xr-xr-x 291 root root    0 Nov 27 18:05 proc
+drwx------   1 root root 4096 Nov 27 05:14 root
+drwxr-xr-x   3 root root 4096 Nov 23 00:00 run
+lrwxrwxrwx   1 root root    8 Nov  8 20:20 sbin -> usr/sbin
+drwxr-xr-x   2 root root 4096 Nov 23 00:00 srv
+dr-xr-xr-x  13 root root    0 Nov 27 18:05 sys
+drwxr-xr-x   2 root root 4096 Nov 27 18:05 tests
+drwxrwxrwt   2 root root 4096 Nov 23 00:00 tmp
+drwxr-xr-x   1 root root 4096 Nov 23 00:00 usr
+drwxr-xr-x   1 root root 4096 Nov 23 00:00 var
+drwxr-xr-x   1 root root 4096 Nov 27 05:14 workspace
+
+/tests:
+total 24
+drwxr-xr-x 2 root root 4096 Nov 27 18:05 .
+drwxr-xr-x 1 root root 4096 Nov 27 18:05 ..
+-rwxr-xr-x 1 root root   74 Nov 27 05:26 fail_to_pass.json
+-rwxr-xr-x 1 root root   29 Nov 26 15:37 pass_to_pass.json
+-rwxr-xr-x 1 root root  508 Nov 27 18:05 test.sh
+-rwxr-xr-x 1 root root  522 Nov 27 18:05 test_task_1_custom_param_type.py
+
+/workspace:
+total 12
+drwxr-xr-x  1 root root 4096 Nov 27 05:14 .
+drwxr-xr-x  1 root root 4096 Nov 27 18:05 ..
+drwxr-xr-x 10 root root 4096 Nov 27 05:14 repo
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /workspace/repo
+configfile: pyproject.toml
+collected 0 items / 1 error
+
+==================================== ERRORS ====================================
+___________ ERROR collecting tests/test_task_1_custom_param_type.py ____________
+ImportError while importing test module '/workspace/repo/tests/test_task_1_custom_param_type.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_task_1_custom_param_type.py:3: in <module>
+    from click.types import EvenIntParamType
+E   ImportError: cannot import name 'EvenIntParamType' from 'click.types' (/workspace/repo/src/click/types.py)
+=========================== short test summary info ============================
+ERROR tests/test_task_1_custom_param_type.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+=============================== 1 error in 0.09s ===============================

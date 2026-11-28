@@ -1,0 +1,5 @@
+id = "task_4_output_formatter_flag"
+title = "Flag-controlled output format"
+repository = "https://github.com/pallets/click.git"
+base_commit = "fd183b2ced1cb5857784fe7fb22f4982f671f098"
+license = "BSD-3-Clause"

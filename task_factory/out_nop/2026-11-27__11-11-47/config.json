@@ -1,0 +1,8 @@
+{
+    "jobs_dir": "out_nop",
+    "tasks": [
+        {
+            "path": "generated_tasks\\task_1_custom_param_type"
+        }
+    ]
+}

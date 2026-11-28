@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /workspace/repo
+configfile: pyproject.toml
+collected 1 item
+
+tests/test_task_3_group_hook_state.py F                                  [100%]
+
+=================================== FAILURES ===================================
+_____________________ test_task_3_group_hook_state_feature _____________________
+
+    def test_task_3_group_hook_state_feature():
+        # Replace with real assertion that fails before patch and passes after patch
+>       assert False, 'Feature not implemented yet'
+E       AssertionError: Feature not implemented yet
+E       assert False
+
+tests/test_task_3_group_hook_state.py:5: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_task_3_group_hook_state.py::test_task_3_group_hook_state_feature
+============================== 1 failed in 0.02s ===============================

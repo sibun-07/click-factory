@@ -1,0 +1,25 @@
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__a5a7509d8dc559cc36355358f382177b: docker inspect returned 1
+Skipping image OS validation for hb__a5a7509d8dc559cc36355358f382177b: docker inspect returned 1
+Skipping image OS validation for hb__a5a7509d8dc559cc36355358f382177b: docker inspect returned 1
+Skipping image OS validation for hb__a5a7509d8dc559cc36355358f382177b: docker inspect returned 1
+Trial task_4_output_formatter_flag__Fv7qKrS failed: Solution script not found: C:\Users\KIIT\click-factory\task_factory\generated_tasks\task_4_output_formatter_flag\solution\solve.sh
+Collecting main service artifacts
+Trial task_2_env_precedence_rule__ZHHC9TF failed: Solution script not found: C:\Users\KIIT\click-factory\task_factory\generated_tasks\task_2_env_precedence_rule\solution\solve.sh
+Collecting main service artifacts
+Trial task_1_custom_param_type__XGUDcCv failed: Solution script not found: C:\Users\KIIT\click-factory\task_factory\generated_tasks\task_1_custom_param_type\solution\solve.sh
+Collecting main service artifacts
+Trial task_3_group_hook_state__ptg6jM8 failed: Solution script not found: C:\Users\KIIT\click-factory\task_factory\generated_tasks\task_3_group_hook_state\solution\solve.sh
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Not retrying trial because the maximum number of retries has been reached
+Not retrying trial because the maximum number of retries has been reached
+Not retrying trial because the maximum number of retries has been reached
+Skipping image OS validation for hb__a5a7509d8dc559cc36355358f382177b: docker inspect returned 1
+Trial task_5_option_conflict_rule__sGogBsz failed: Solution script not found: C:\Users\KIIT\click-factory\task_factory\generated_tasks\task_5_option_conflict_rule\solution\solve.sh
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached

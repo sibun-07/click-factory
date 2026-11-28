@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "generated_tasks\\task_2_env_precedence_rule"
+    },
+    "trial_name": "task_2_env_precedence_rule__o3UMy6u",
+    "trials_dir": "out_nop_all\\2026-11-27__22-44-38",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "403c9e2c-50b8-44b9-a0f2-d1de1c666dfd"
+}

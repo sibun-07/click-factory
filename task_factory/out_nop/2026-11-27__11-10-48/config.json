@@ -1,0 +1,13 @@
+{
+    "jobs_dir": "out_nop",
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "generated_tasks\\task_1_custom_param_type"
+        }
+    ]
+}

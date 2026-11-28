@@ -1,0 +1,14 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index f57ada6..1f415e5 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -3133,3 +3133,8 @@ def __getattr__(name: str) -> object:
+         return _MultiCommand
+ 
+     raise AttributeError(name)
++
++def set_group_hook_state(ctx, key, value):
++    obj = ctx.ensure_object(dict)
++    obj[key] = value
++    return obj[key]
+\ No newline at end of file

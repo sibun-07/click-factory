@@ -1,0 +1,21 @@
+{
+    "job_name": "2026-11-27__23-32-19",
+    "jobs_dir": "out_oracle_all",
+    "tasks": [
+        {
+            "path": "generated_tasks\\task_1_custom_param_type"
+        },
+        {
+            "path": "generated_tasks\\task_2_env_precedence_rule"
+        },
+        {
+            "path": "generated_tasks\\task_3_group_hook_state"
+        },
+        {
+            "path": "generated_tasks\\task_4_output_formatter_flag"
+        },
+        {
+            "path": "generated_tasks\\task_5_option_conflict_rule"
+        }
+    ]
+}

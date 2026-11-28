@@ -1,0 +1,26 @@
+{
+    "job_name": "2026-11-28__19-02-05",
+    "jobs_dir": "out_nop_all",
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "generated_tasks\\task_1_custom_param_type"
+        },
+        {
+            "path": "generated_tasks\\task_2_env_precedence_rule"
+        },
+        {
+            "path": "generated_tasks\\task_3_group_hook_state"
+        },
+        {
+            "path": "generated_tasks\\task_4_output_formatter_flag"
+        },
+        {
+            "path": "generated_tasks\\task_5_option_conflict_rule"
+        }
+    ]
+}

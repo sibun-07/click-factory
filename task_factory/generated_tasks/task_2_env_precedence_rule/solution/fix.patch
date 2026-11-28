@@ -1,0 +1,17 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index f57ada6..e030d9a 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -3133,3 +3133,11 @@ def __getattr__(name: str) -> object:
+         return _MultiCommand
+ 
+     raise AttributeError(name)
++
++def resolve_env_precedence(names, default=None):
++    import os
++
++    for name in names:
++        if name in os.environ and os.environ[name] != "":
++            return os.environ[name]
++    return default
+\ No newline at end of file

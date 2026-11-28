@@ -1,0 +1,3 @@
+Skipping image OS validation for hb__a5a7509d8dc559cc36355358f382177b: docker inspect returned 1
+Collecting main service artifacts
+Trial task_3_group_hook_state__kMEWSDN failed: No reward file found at out_oracle_all\2026-11-27__23-37-13\task_3_group_hook_state__kMEWSDN\verifier\reward.txt or out_oracle_all\2026-11-27__23-37-13\task_3_group_hook_state__kMEWSDN\verifier\reward.json
